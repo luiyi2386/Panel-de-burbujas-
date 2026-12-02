@@ -1,21 +1,3 @@
 plugins {
-    id 'com.android.application'
-}
-
-android {
-    namespace 'mx.panelburbujas.app'
-    compileSdk 36
-
-    defaultConfig {
-        applicationId 'mx.panelburbujas.app'
-        minSdk 26
-        targetSdk 35
-        versionCode 1
-        versionName '1.0'
-    }
-}
-
-dependencies {
-    implementation 'androidx.webkit:webkit:1.14.0'
-    implementation 'androidx.activity:activity:1.10.1'
+    id 'com.android.application' version '8.13.2' apply false
 }
